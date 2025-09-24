@@ -4,11 +4,14 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import utilities.PageUtility;
+import utilities.WaitUtility;
+
 
 public class HomePage {
 
    public WebDriver driver;
    PageUtility pageutility=new PageUtility();	
+   WaitUtility waitutility;
    
 	public HomePage(WebDriver driver) {
 		this.driver=driver;
@@ -17,6 +20,7 @@ public class HomePage {
 	
 	@FindBy(xpath = "//img[@src='https://groceryapp.uniqassosiates.com/public/assets/admin/dist/img/avatar5.png']")WebElement adminIcon;
 	public HomePage clickAdminIcon() {
+		waitutility.waitUntilClickable(driver, adminIcon);;
 		pageutility.clickElement(adminIcon);
 		return this;
 	}

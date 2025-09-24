@@ -25,7 +25,7 @@ public class LoginTest extends TestNGBase {
 		Assert.assertEquals(actual, expected, Messages.VALIDCREDENTIALERROR);
 	}
 
-	@Test(priority = 2, description = "Login With Valid Username Invalid Password",groups = {"smoke"}) //groups = {"smoke"} to select test cases to run for smoke/sanity/regression
+	@Test( priority = 2,description = "Login With Valid Username Invalid Password",groups = {"smoke"}) //groups = {"smoke"} to select test cases to run for smoke/sanity/regression
 	public void verifyLoginWithValidUsernameInvalidpassword() throws IOException
 	{
 		String usernameValue = ExcelUtility.getStringData(2, 0, Constants.LOGINSHEET);
@@ -36,7 +36,7 @@ public class LoginTest extends TestNGBase {
 		Assert.assertTrue(isloginalertdisplayed,Messages.INVALIDUSERNAMEVALIDPASSWORDERROR); 
 	}
 
-	@Test(priority = 3, description = "Login With Invalid Username Valid Password")
+	@Test( priority = 3,description = "Login With Invalid Username Valid Password")
 
 	public void verifyLoginWithInvalidUsernameValidpassword() throws IOException {
 		String usernameValue = ExcelUtility.getStringData(3, 0, Constants.LOGINSHEET);
@@ -61,6 +61,7 @@ public class LoginTest extends TestNGBase {
 	}
 	
 	// annotation provided by testNg. more coverage 
+
 	@DataProvider(name="loginProvider")
 	public Object[][] getDataFromDataProvider() throws IOException
 	{

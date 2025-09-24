@@ -8,9 +8,9 @@ import com.aventstack.extentreports.ExtentTest;
 import com.aventstack.extentreports.Status;
 import utilities.ExtentReportUtility;
 
-// we got the report template Listener class is used for to inject the test log template
-//ITestListener is an interface and we override the method like onTestSuccess,onTestSuccess...
-//listeners is nothng but a class which contains the methods(onTestSuccess,onTestStart,onTestFailure...), which are implemented from ITestListener interface 
+// we got the report template-> Listener class is used to inject the test log to template
+//ITestListener is an interface and we override the method like onTestStart,onTestSuccess...
+//listeners is nothing but a class which contains the methods(onTestSuccess,onTestStart,onTestFailure...), which are implemented from ITestListener interface 
 public class Listener implements ITestListener {
 
 	ExtentTest test;
@@ -18,7 +18,7 @@ public class Listener implements ITestListener {
 	ThreadLocal<ExtentTest> extentTest = new ThreadLocal<ExtentTest>();
 
 	public void onTestStart(ITestResult result)
-	// Retrieve info/data like methodName/testcase and descriptionname  when test case start run
+	// Retrieve info/data like methodName/test case and description name  when test case start run
 	{
 
 		ITestListener.super.onTestStart(result);

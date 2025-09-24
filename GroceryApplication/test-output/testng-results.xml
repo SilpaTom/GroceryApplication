@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-17T14:16:26 IST" name="Suite" finished-at="2025-09-17T14:16:43 IST" duration-ms="16188">
+  <suite started-at="2025-09-24T10:58:12 IST" name="Suite" finished-at="2025-09-24T10:58:29 IST" duration-ms="17587">
     <groups>
+      <group name="smoke">
+        <method signature="LoginTest.verifyLoginWithValidUsernameInvalidpassword()[pri:0, instance:testscript.LoginTest@508dec2b]" name="verifyLoginWithValidUsernameInvalidpassword" class="testscript.LoginTest"/>
+      </group> <!-- smoke -->
     </groups>
-    <test started-at="2025-09-17T14:16:26 IST" name="Test" finished-at="2025-09-17T14:16:43 IST" duration-ms="16188">
-      <class name="testscript.ManageNewsTest">
-        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:26 IST" name="browserInitializer" finished-at="2025-09-17T14:16:29 IST" duration-ms="2554" status="PASS">
+    <test started-at="2025-09-24T10:58:12 IST" name="Test" finished-at="2025-09-24T10:58:29 IST" duration-ms="17587">
+      <class name="testscript.LoginTest">
+        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:12 IST" name="browserInitializer" finished-at="2025-09-24T10:58:14 IST" duration-ms="2543" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,22 +21,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browserInitializer -->
-        <test-method signature="verifyAddNews()[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:29 IST" name="verifyAddNews" description="verify Add News" finished-at="2025-09-17T14:16:32 IST" duration-ms="2925" status="PASS">
+        <test-method signature="verifyLoginWithInvalidUsernameValidpassword()[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:14 IST" name="verifyLoginWithInvalidUsernameValidpassword" description="Login With Invalid Username Valid Password" finished-at="2025-09-24T10:58:16 IST" duration-ms="1565" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyAddNews -->
-        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:32 IST" name="driverQuit" finished-at="2025-09-17T14:16:32 IST" duration-ms="293" status="PASS">
+        </test-method> <!-- verifyLoginWithInvalidUsernameValidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:16 IST" name="driverQuit" finished-at="2025-09-24T10:58:16 IST" duration-ms="294" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyAddNews status=SUCCESS method=ManageNewsTest.verifyAddNews()[pri:0, instance:testscript.ManageNewsTest@6933b6c6] output={null}]]]>
+                <![CDATA[[TestResult name=verifyLoginWithInvalidUsernameValidpassword status=SUCCESS method=LoginTest.verifyLoginWithInvalidUsernameValidpassword()[pri:0, instance:testscript.LoginTest@508dec2b] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- driverQuit -->
-        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:32 IST" name="browserInitializer" finished-at="2025-09-17T14:16:34 IST" duration-ms="1424" status="PASS">
+        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:16 IST" name="browserInitializer" finished-at="2025-09-24T10:58:18 IST" duration-ms="1687" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -44,22 +47,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browserInitializer -->
-        <test-method signature="verifyHome()[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:34 IST" name="verifyHome" description="verify Home Button" finished-at="2025-09-17T14:16:35 IST" duration-ms="1561" status="PASS">
+        <test-method signature="verifyLoginWithValidCredentials()[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:18 IST" name="verifyLoginWithValidCredentials" description="login with valid credentials" finished-at="2025-09-24T10:58:19 IST" duration-ms="905" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifyHome -->
-        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:35 IST" name="driverQuit" finished-at="2025-09-17T14:16:36 IST" duration-ms="260" status="PASS">
+        </test-method> <!-- verifyLoginWithValidCredentials -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:19 IST" name="driverQuit" finished-at="2025-09-24T10:58:19 IST" duration-ms="325" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifyHome status=SUCCESS method=ManageNewsTest.verifyHome()[pri:0, instance:testscript.ManageNewsTest@6933b6c6] output={null}]]]>
+                <![CDATA[[TestResult name=verifyLoginWithValidCredentials status=SUCCESS method=LoginTest.verifyLoginWithValidCredentials()[pri:0, instance:testscript.LoginTest@508dec2b] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- driverQuit -->
-        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:36 IST" name="browserInitializer" finished-at="2025-09-17T14:16:37 IST" duration-ms="1428" status="PASS">
+        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:19 IST" name="browserInitializer" finished-at="2025-09-24T10:58:21 IST" duration-ms="1602" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -70,22 +73,22 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browserInitializer -->
-        <test-method signature="verifySearchAndReset()[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:37 IST" name="verifySearchAndReset" description="Verify Reset button in Search" finished-at="2025-09-17T14:16:39 IST" duration-ms="1824" status="PASS">
+        <test-method signature="verifyLoginWithValidUsernameInvalidpassword()[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:21 IST" name="verifyLoginWithValidUsernameInvalidpassword" description="Login With Valid Username Invalid Password" finished-at="2025-09-24T10:58:21 IST" duration-ms="708" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- verifySearchAndReset -->
-        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:39 IST" name="driverQuit" finished-at="2025-09-17T14:16:39 IST" duration-ms="244" status="PASS">
+        </test-method> <!-- verifyLoginWithValidUsernameInvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:21 IST" name="driverQuit" finished-at="2025-09-24T10:58:22 IST" duration-ms="279" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifySearchAndReset status=SUCCESS method=ManageNewsTest.verifySearchAndReset()[pri:0, instance:testscript.ManageNewsTest@6933b6c6] output={null}]]]>
+                <![CDATA[[TestResult name=verifyLoginWithValidUsernameInvalidpassword status=SUCCESS method=LoginTest.verifyLoginWithValidUsernameInvalidpassword()[pri:0, instance:testscript.LoginTest@508dec2b] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- driverQuit -->
-        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:39 IST" name="browserInitializer" finished-at="2025-09-17T14:16:41 IST" duration-ms="1589" status="PASS">
+        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:22 IST" name="browserInitializer" finished-at="2025-09-24T10:58:23 IST" duration-ms="1532" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -96,22 +99,110 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- browserInitializer -->
-        <test-method signature="verifySearchAndSearch()[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:41 IST" name="verifySearchAndSearch" description="Verify Search button in Search()" finished-at="2025-09-17T14:16:42 IST" duration-ms="1738" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifySearchAndSearch -->
-        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.ManageNewsTest@6933b6c6]" started-at="2025-09-17T14:16:42 IST" name="driverQuit" finished-at="2025-09-17T14:16:43 IST" duration-ms="272" status="PASS">
+        <test-method signature="verifyLoginWithInvalidUsernameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:23 IST" name="verifyLoginWithInvalidUsernameInvalidpassword" description="Login With Invalid Username Invalid Password" data-provider="loginProvider" finished-at="2025-09-24T10:58:24 IST" duration-ms="629" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=verifySearchAndSearch status=SUCCESS method=ManageNewsTest.verifySearchAndSearch()[pri:0, instance:testscript.ManageNewsTest@6933b6c6] output={null}]]]>
+                <![CDATA[user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidUsernameInvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:24 IST" name="driverQuit" finished-at="2025-09-24T10:58:24 IST" duration-ms="293" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLoginWithInvalidUsernameInvalidpassword status=SUCCESS method=LoginTest.verifyLoginWithInvalidUsernameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@508dec2b] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- driverQuit -->
-      </class> <!-- testscript.ManageNewsTest -->
+        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:24 IST" name="browserInitializer" finished-at="2025-09-24T10:58:26 IST" duration-ms="1591" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserInitializer -->
+        <test-method signature="verifyLoginWithInvalidUsernameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:26 IST" name="verifyLoginWithInvalidUsernameInvalidpassword" description="Login With Invalid Username Invalid Password" data-provider="loginProvider" finished-at="2025-09-24T10:58:26 IST" duration-ms="669" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[username]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[pass]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidUsernameInvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:26 IST" name="driverQuit" finished-at="2025-09-24T10:58:27 IST" duration-ms="335" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLoginWithInvalidUsernameInvalidpassword status=SUCCESS method=LoginTest.verifyLoginWithInvalidUsernameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@508dec2b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+        <test-method is-config="true" signature="browserInitializer(java.lang.String)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:27 IST" name="browserInitializer" finished-at="2025-09-24T10:58:28 IST" duration-ms="1597" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserInitializer -->
+        <test-method signature="verifyLoginWithInvalidUsernameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:28 IST" name="verifyLoginWithInvalidUsernameInvalidpassword" description="Login With Invalid Username Invalid Password" data-provider="loginProvider" finished-at="2025-09-24T10:58:29 IST" duration-ms="677" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[user1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[password1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginWithInvalidUsernameInvalidpassword -->
+        <test-method is-config="true" signature="driverQuit(org.testng.ITestResult)[pri:0, instance:testscript.LoginTest@508dec2b]" started-at="2025-09-24T10:58:29 IST" name="driverQuit" finished-at="2025-09-24T10:58:29 IST" duration-ms="277" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLoginWithInvalidUsernameInvalidpassword status=SUCCESS method=LoginTest.verifyLoginWithInvalidUsernameInvalidpassword(java.lang.String,java.lang.String)[pri:4, instance:testscript.LoginTest@508dec2b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- driverQuit -->
+      </class> <!-- testscript.LoginTest -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

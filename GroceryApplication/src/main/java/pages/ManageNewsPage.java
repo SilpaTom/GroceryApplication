@@ -4,11 +4,14 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import utilities.PageUtility;
+import utilities.WaitUtility;
+
 
 public class ManageNewsPage {
 	
 		public WebDriver driver;
 		PageUtility pageutility=new PageUtility();
+		WaitUtility waitutility;
 		
 	   public ManageNewsPage(WebDriver driver)
 	   {
@@ -19,6 +22,7 @@ public class ManageNewsPage {
 	  @FindBy(xpath = "//a[@class='btn btn-rounded btn-danger']")WebElement newbtn;
 	  public ManageNewsPage clickNewButton()
 	  {
+		 waitutility.waitUntilClickable(driver, newbtn);
 		 pageutility.clickElement(newbtn);
 		 return this;
 	  }
@@ -93,4 +97,3 @@ public class ManageNewsPage {
 	  
 
 	}
-

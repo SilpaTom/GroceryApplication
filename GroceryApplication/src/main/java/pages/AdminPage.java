@@ -5,7 +5,6 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
-
 import utilities.PageUtility;
 import utilities.WaitUtility;
 
@@ -13,7 +12,7 @@ import utilities.WaitUtility;
 public class AdminPage {
 	public WebDriver driver;
 	PageUtility pageutility=new PageUtility();
-	WaitUtility waitut=new WaitUtility();
+	WaitUtility waitutility=new WaitUtility();
 	
    public AdminPage(WebDriver driver) {
 	  this.driver=driver; 
@@ -53,6 +52,7 @@ public class AdminPage {
    @FindBy(xpath = "//button[@name='Create']")WebElement savebutton;
    public AdminPage clickSaveButton() 
    {
+	waitutility.waitUntilClickable(driver, savebutton);
 	pageutility.clickElement(savebutton);
 	return this;
 	 

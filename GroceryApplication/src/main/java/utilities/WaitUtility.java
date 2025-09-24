@@ -1,3 +1,5 @@
+
+// explicit wait- Waits for a specific condition for a specific element
 package utilities;
 import java.time.Duration;
 import org.openqa.selenium.WebDriver;

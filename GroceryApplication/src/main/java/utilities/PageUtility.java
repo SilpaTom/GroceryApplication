@@ -1,5 +1,7 @@
 
-//common reusable actions across all pages 
+//Provides reusable methods to interact with web elements and invoked in the page classes
+
+
 package utilities;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;

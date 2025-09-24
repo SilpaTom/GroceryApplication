@@ -10,6 +10,7 @@ import pages.LoginPage;
 import pages.ManageNewsPage;
 import utilities.ExcelUtility;
 
+
 public class ManageNewsTest extends TestNGBase{
 	HomePage homepage;
 	ManageNewsPage mangenewspage;

@@ -1,4 +1,4 @@
-package base;
+ package base;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.time.Duration;
@@ -17,8 +17,8 @@ import constant.Constants;
 import utilities.ScreenshotUtility;
 
 public class TestNGBase {
-	Properties prop; // defining object  for Properties class
-	FileInputStream f;	// defining object  for FileInputStream class,to read a file
+	Properties prop; // defining object for Properties class
+	FileInputStream f;	// defining object for FileInputStream class,to read a file
 	public WebDriver driver;
 		@BeforeMethod(alwaysRun = true)
 		@Parameters("browser") // this is name="browser" from testng.xml
@@ -42,7 +42,7 @@ public class TestNGBase {
 			
 			driver=new ChromeDriver(options);
 			}
-			else if(browser.equalsIgnoreCase("Firefox")) 
+			else if(browser.equalsIgnoreCase("Firefox"))
 			{
 				driver=new FirefoxDriver();
 			}
@@ -56,11 +56,16 @@ public class TestNGBase {
 	  	driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(5));
 	  	}
 
+//		public void quitAndClose() 
+//		{ 
+//			driver.close();
+//		    driver.quit();
+//		}
 //	// we need run this this after each test case
 //	// alwaysRun = true : if the test script fails in the middle of the test case.
 //  // to ensure the method following is executed before test case is terminated
 //	//iTestResult= test case pass/fail
-//	//ITestResult: in built interface provided by testng. which includes all the date of one testcase
+//	//ITestResult: in built interface provided by testng. which includes all the data of  test cases executed
 
 	@AfterMethod(alwaysRun = true)
 		public void driverQuit(ITestResult iTestResult) throws IOException
